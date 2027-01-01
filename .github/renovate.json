@@ -5,7 +5,7 @@
     ":separateMultipleMajorReleases",
     "abandonments:recommended",
     ":semanticCommits",
-    ":dependencyDashboard"
+    ":disableDependencyDashboard"
   ],
   "timezone": "Europe/Oslo",
   "schedule": ["before 09:00 on monday"],
